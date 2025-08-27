@@ -1,0 +1,8 @@
+wait("0.2")
+echo "# Ezekiel07581gui" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/ezeckyhery0-cloud/Ezekiel07581gui.git
+git push -u origin main
